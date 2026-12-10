@@ -100,7 +100,7 @@ button:focus-visible {
 .hero {
   padding: 2.5rem;
   margin-bottom: 3rem;
-  background-color: #ffffff;
+  background-color: #a29494;
   border: 1px solid #e4e2ee;
   border-radius: 12px;
 }
@@ -116,6 +116,7 @@ button:focus-visible {
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
+  color: #5b21b6;
 }
 
 .cta:hover {
